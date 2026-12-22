@@ -1,6 +1,6 @@
 <div align="center">
 
-<p><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Sparkles.webp" width="32" height="32" alt="Sparkles"> <b><font size="6">Minimalistic Wallpaper Collection</font></b> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Sparkles.webp" width="32" height="32" alt="Sparkles"></p>
+# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Sparkles.webp" width="32" height="32" alt="Sparkles"> Minimalistic Wallpaper Collection <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Sparkles.webp" width="32" height="32" alt="Sparkles">
 
 A curated collection of desktop wallpapers stored in [`wallpapers/`](wallpapers/).
 
@@ -9,7 +9,9 @@ A curated collection of desktop wallpapers stored in [`wallpapers/`](wallpapers/
 
 </div>
 
-<p><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Artist%20Palette.webp" width="28" height="28" alt="Artist Palette"> <b><font size="5">Gallery</font></b> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Artist%20Palette.webp" width="28" height="28" alt="Artist Palette"></p>
+---
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Artist%20Palette.webp" width="28" height="28" alt="Artist Palette"> Gallery
 
 | | | |
 | :---: | :---: | :---: |
@@ -22,7 +24,9 @@ A curated collection of desktop wallpapers stored in [`wallpapers/`](wallpapers/
 | <a href="wallpapers/meadow.png"><img src="wallpapers/meadow.png" width="260" height="150" alt="Meadow"></a><br><sub>[**`meadow.png`**](wallpapers/meadow.png)</sub> | <a href="wallpapers/my-neighbor-totoro-sunflowers(1).png"><img src="wallpapers/my-neighbor-totoro-sunflowers(1).png" width="260" height="150" alt="Totoro Sunflowers"></a><br><sub>[**`Totoro Sunflowers`**](wallpapers/my-neighbor-totoro-sunflowers(1).png)</sub> | <a href="wallpapers/pastel-window.png"><img src="wallpapers/pastel-window.png" width="260" height="150" alt="Pastel Window"></a><br><sub>[**`pastel-window.png`**](wallpapers/pastel-window.png)</sub> |
 | <a href="wallpapers/sky.png"><img src="wallpapers/sky.png" width="260" height="150" alt="Sky"></a><br><sub>[**`sky.png`**](wallpapers/sky.png)</sub> | <a href="wallpapers/the-house-of-dreams-bi.jpg"><img src="wallpapers/the-house-of-dreams-bi.jpg" width="260" height="150" alt="The House of Dreams"></a><br><sub>[**`House of Dreams`**](wallpapers/the-house-of-dreams-bi.jpg)</sub> | |
 
-<p><b><font size="5">Quick Clone</font></b></p>
+---
+
+## Quick Clone
 
 ```bash
 git clone [https://github.com/xarefin/paper.git](https://github.com/xarefin/paper.git)
