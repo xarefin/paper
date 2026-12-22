@@ -8,10 +8,6 @@ A curated collection of desktop wallpapers stored in [`wallpapers/`](wallpapers/
 
 </div>
 
----
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Artist%20Palette.webp" width="28" height="28" alt="Artist Palette"> Gallery
-
 | | | |
 | :---: | :---: | :---: |
 | <a href="wallpapers/025.jpg"><img src="wallpapers/025.jpg" width="260" height="150" alt="025"></a><br><sub>[**`025.jpg`**](wallpapers/025.jpg)</sub> | <a href="wallpapers/12.jpg"><img src="wallpapers/12.jpg" width="260" height="150" alt="12"></a><br><sub>[**`12.jpg`**](wallpapers/12.jpg)</sub> | <a href="wallpapers/151489-3840x2160-desktop-4k-ponyo-wallpaper-photo.jpg"><img src="wallpapers/151489-3840x2160-desktop-4k-ponyo-wallpaper-photo.jpg" width="260" height="150" alt="Ponyo 4K"></a><br><sub>[**`Ponyo 4K`**](wallpapers/151489-3840x2160-desktop-4k-ponyo-wallpaper-photo.jpg)</sub> |
