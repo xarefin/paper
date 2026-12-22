@@ -11,7 +11,7 @@ A curated collection of desktop wallpapers stored in [`wallpapers/`](wallpapers/
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Artist%20Palette.webp" width="28" height="28" alt="Artist Palette"> Gallery
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Artist%20Palette.webp" width="28" height="28" alt="Artist Palette"> Gallery <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Artist%20Palette.webp" width="28" height="28" alt="Artist Palette">
 
 | | | |
 | :---: | :---: | :---: |
