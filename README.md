@@ -18,11 +18,3 @@ A curated collection of desktop wallpapers stored in [`wallpapers/`](wallpapers/
 | <a href="wallpapers/clouds(1).jpg"><img src="wallpapers/clouds(1).jpg" width="260" height="150" alt="Clouds (1)"></a><br><sub>[**`clouds(1).jpg`**](wallpapers/clouds(1).jpg)</sub> | <a href="wallpapers/d71hj10-cb68bc64-0c64-4cfc-a105-7bbeb40975fb.jpg"><img src="wallpapers/d71hj10-cb68bc64-0c64-4cfc-a105-7bbeb40975fb.jpg" width="260" height="150" alt="d71hj10"></a><br><sub>[**`d71hj10`**](wallpapers/d71hj10-cb68bc64-0c64-4cfc-a105-7bbeb40975fb.jpg)</sub> | <a href="wallpapers/future-town.jpg"><img src="wallpapers/future-town.jpg" width="260" height="150" alt="Future Town"></a><br><sub>[**`Future Town`**](wallpapers/future-town.jpg)</sub> |
 | <a href="wallpapers/meadow.png"><img src="wallpapers/meadow.png" width="260" height="150" alt="Meadow"></a><br><sub>[**`meadow.png`**](wallpapers/meadow.png)</sub> | <a href="wallpapers/my-neighbor-totoro-sunflowers(1).png"><img src="wallpapers/my-neighbor-totoro-sunflowers(1).png" width="260" height="150" alt="Totoro Sunflowers"></a><br><sub>[**`Totoro Sunflowers`**](wallpapers/my-neighbor-totoro-sunflowers(1).png)</sub> | <a href="wallpapers/pastel-window.png"><img src="wallpapers/pastel-window.png" width="260" height="150" alt="Pastel Window"></a><br><sub>[**`pastel-window.png`**](wallpapers/pastel-window.png)</sub> |
 | <a href="wallpapers/sky.png"><img src="wallpapers/sky.png" width="260" height="150" alt="Sky"></a><br><sub>[**`sky.png`**](wallpapers/sky.png)</sub> | <a href="wallpapers/the-house-of-dreams-bi.jpg"><img src="wallpapers/the-house-of-dreams-bi.jpg" width="260" height="150" alt="The House of Dreams"></a><br><sub>[**`House of Dreams`**](wallpapers/the-house-of-dreams-bi.jpg)</sub> | |
-
-<a href="https://www.star-history.com/#xarefin/paper&Date">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=xarefin/paper&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=xarefin/paper&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=xarefin/paper&type=Date" />
- </picture>
-</a>
