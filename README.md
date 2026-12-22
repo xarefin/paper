@@ -2,7 +2,7 @@
 
 # <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Sparkles.webp" width="32" height="32" alt="Sparkles"> Paper <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Sparkles.webp" width="32" height="32" alt="Sparkles">
 
-A curated collection of desktop wallpapers stored in [`wallpapers/`](wallpapers/)[cite: 5].
+A curated collection of desktop wallpapers stored in [`wallpapers/`](wallpapers/).
 
 ![Wallpapers](https://img.shields.io/badge/wallpapers-23-7c3aed?style=for-the-badge)
 
