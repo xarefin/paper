@@ -1,17 +1,17 @@
 <div align="center">
 
-# Minimalistic Wallpaper Collection
+# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Sparkles.webp" width="32" height="32" alt="Sparkles"> Minimalistic Wallpaper Collection <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Sparkles.webp" width="32" height="32" alt="Sparkles">
 
 A curated collection of desktop wallpapers stored in [`wallpapers/`](wallpapers/).
 
 ![Wallpapers](https://img.shields.io/badge/wallpapers-23-7c3aed?style=for-the-badge)
-![Folder](https://img.shields.io/badge/folder-paper%2F-0ea5e9?style=for-the-badge)
+![Folder](https://img.shields.io/badge/folder-wallpapers%2F-0ea5e9?style=for-the-badge)
 
 </div>
 
 ---
 
-## Gallery
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Artist%20Palette.webp" width="28" height="28" alt="Artist Palette"> Gallery
 
 | | | |
 | :---: | :---: | :---: |
