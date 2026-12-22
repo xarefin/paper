@@ -1,6 +1,6 @@
 <div align="center">
 
-# paper
+# Minimalistic Wallpaper Collection
 
 A curated collection of desktop wallpapers stored in [`paper/`](paper/).
 
